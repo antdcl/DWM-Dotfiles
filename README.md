@@ -5,7 +5,8 @@ Minimalist suckless setup (`dwm`, `slstatus`, `st`) with custom configs and dotf
 ## Preview
 
 <!-- Replace with your screenshots later -->
-![Screenshot](preview.png)
+<img width="1920" height="1080" alt="preview" src="https://github.com/user-attachments/assets/abc2c6d3-bf18-4f00-b110-3678db713662" />
+
 
 ## What's Inside
 
