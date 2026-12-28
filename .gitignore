@@ -1,0 +1,6 @@
+*.o
+*.rej
+*.orig
+dwm/dwm
+slstatus/slstatus
+st/st
